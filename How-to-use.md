@@ -1,4 +1,4 @@
-## Commands
+# Commands
 
 - **mfa_add** &lt;name&gt; &lt;secret&gt;: Add a new secret.
 - **mfa_delete** &lt;name&gt; Delete a stored secret.
@@ -8,7 +8,7 @@
 - **mfa_export** &lt;file_path&gt;: Export secrets to a file.
 - **mfa_help** Show this help message.
 
-## Summarized Commands
+# Summarized Commands
 
 - **mfa** &lt;name&gt; &lt;secret&gt;: Add a new secret.
 - **mfd** &lt;name&gt; Delete a stored secret.
